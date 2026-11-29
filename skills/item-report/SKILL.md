@@ -36,8 +36,8 @@ Number the answers 1 to 8. Do not skip one; if it does not apply, say so in a fe
 - Short. Bottom line first. No walls of text. If the operator asks for a "tldr", give one or two lines.
 - Plain words. Keep code identifiers and paths out of the answers unless needed, or move them to a short appendix at the end.
 - No analogies and no decoration, unless the operator asks for one.
-- If a progress-display skill is installed, end the message with its block.
-- If a session-modes skill is installed and the session is autonomous, deliver the report as usual, keep it short, and do not stop to ask. Send anything that needs the operator to the operator queue and keep going.
+- If the session already ends messages with a progress block, end the report with it too.
+- If the session is running unattended, deliver the report as usual, keep it short, and do not stop to wait for an answer; record anything that needs the operator where the session already collects such items, and keep going.
 - When you must ask the operator directly, ask one question at a time, with a brief explanation first.
 
 ## 5. Example

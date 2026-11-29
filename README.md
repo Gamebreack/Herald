@@ -6,16 +6,7 @@ Herald holds `item-report`, an optional Agent Skill: when an agent finishes a wo
 
 ## What it does
 
-1. Which step of the product is this?
-2. What does it do?
-3. What did you do?
-4. What is the expected behavior?
-5. Did we accomplish it?
-6. How did you test to validate the behavior? What the tests prove, in plain words, including mutation checks (the code was broken on purpose and a test caught it). A list of commands alone is not an answer.
-7. Did something break, including what reviews found?
-8. If so, is there an automated test so it cannot regress?
-
-The skill also sets the style: short, bottom line first, confirmed results kept apart from assumptions, "not tested" and "unknown" allowed as answers. The path through these parts is drawn in [flow-map.md](flow-map.md).
+It answers eight numbered questions about the finished item, from what it does to how it was tested and what broke, and keeps confirmed results apart from assumptions. The questions and rules live in one place, [`skills/item-report/SKILL.md`](skills/item-report/SKILL.md); the path through them is drawn in [flow-map.md](flow-map.md).
 
 ## Install
 
