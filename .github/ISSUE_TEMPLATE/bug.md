@@ -1,6 +1,6 @@
 ---
 name: Bug
-about: The item-report skill or validator did not work as documented
+about: The herald skill or validator did not work as documented
 labels: ""
 ---
 

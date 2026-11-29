@@ -1,13 +1,13 @@
 # Herald — repo rules
 
-This repo holds the `item-report` Agent Skill (a plain-word, eight-question report for a finished work item) and a standard-library validator for it. First release: v0.1.0.
+This repo holds the `herald` Agent Skill (a plain-word, eight-question report for a finished work item) and a standard-library validator for it. Current release: v0.2.0.
 
 ## Hard rules
 
 - No commits, pushes, tags, releases or remote changes without explicit operator authorization. Workers never commit or push. Before committing, run the pre-commit hooks; never use `--no-verify`.
 - Maintainers: feature branches merge into a single development branch (`dev`); only `dev` is pushed and PRed to `main`. Outside contributors open the PR from a fork.
-- The skill under `skills/item-report/` stays host-agnostic: no host, harness, agent-type, model or provider names, and no runner or adapter.
-- The skill name stays lowercase `item-report` (Agent Skills naming). The project and repository are called Herald.
+- The skill under `skills/herald/` stays host-agnostic: no host, harness, agent-type, model or provider names, and no runner or adapter.
+- The skill name stays lowercase `herald` (Agent Skills naming). The project and repository are called Herald.
 - One home per fact: link instead of copying.
 - Reference docs stay under 200 lines (`scripts/check-doc-length.sh`).
 - Secrets, credentials, personal endpoints, personal or employer names and machine-specific paths never enter the repo.

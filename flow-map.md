@@ -1,10 +1,10 @@
 # Flow map — from a finished work item to its report
 
-The path through the `item-report` skill, from A (work item finished) to B (operator reads the report). Sources: [skills/item-report/SKILL.md](skills/item-report/SKILL.md) and the [README](README.md). The skill orders the eight questions; the agent answers them in that order.
+The path through the `herald` skill, from A (work item finished) to B (operator reads the report). Sources: [skills/herald/SKILL.md](skills/herald/SKILL.md) and the [README](README.md). The skill orders the eight questions; the agent answers them in that order.
 
 Renders on GitHub and claude.ai; VS Code needs a Mermaid extension.
 
-> **Status:** reviewed by a fresh agent; not rendered. Every stage below exists in `skills/item-report/SKILL.md`. First release: v0.1.0. `mao-setup` offers it as an optional skill once that change lands in MAO; until then, installing it is a manual copy.
+> **Status:** reviewed by a fresh agent; not rendered. Every stage below exists in `skills/herald/SKILL.md`. Current release: v0.2.0. `mao-setup` offers it as an optional skill once that change lands in MAO; until then, installing it is a manual copy.
 > Lines: solid = exists · red dashed or red band = missing · dotted = optional or read-only · "no code yet" (or "not described") box = missing stage · grey = outside the target · light grey dashed box = side path
 
 ## 1. What happens
@@ -67,7 +67,7 @@ The skill instructs the agent; the agent, not the skill, collects the evidence a
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"fontFamily":"system-ui, -apple-system, Segoe UI, sans-serif","fontSize":"15px","primaryTextColor":"#1b221e","lineColor":"#8a968f","edgeLabelBackground":"#ffffff"},"flowchart":{"curve":"basis","nodeSpacing":36,"rankSpacing":44,"padding":14,"htmlLabels":true}}}%%
 flowchart TD
-    SK["<b>item-report</b><br/>the skill"]
+    SK["<b>herald</b><br/>the skill"]
     AG["<b>Agent</b><br/>any host that loads skills"]
     RD["<b>Operator</b><br/>the user"]
     EV["<b>Tests and reviews</b><br/>the project's evidence"]
@@ -92,7 +92,7 @@ flowchart TD
 %%{init: {"theme":"base","themeVariables":{"fontFamily":"system-ui, -apple-system, Segoe UI, sans-serif","fontSize":"15px","actorBkg":"#e7eae8","actorBorder":"#8a968f","actorTextColor":"#1b221e","actorLineColor":"#c3cbc6","signalColor":"#5d6962","signalTextColor":"#1b221e","sequenceNumberColor":"#ffffff","noteBkgColor":"#f1f3f1","noteBorderColor":"#b7c0ba","noteTextColor":"#1b221e"},"sequence":{"mirrorActors":false,"messageMargin":24,"boxMargin":8,"actorMargin":40,"messageFontSize":15,"actorFontSize":15,"noteFontSize":14}}}%%
 sequenceDiagram
     autonumber
-    participant SK as item-report
+    participant SK as herald
     participant AG as Agent
     participant EV as Tests and reviews
     participant RD as Operator
@@ -107,9 +107,9 @@ sequenceDiagram
 
 | Stage | Path |
 |---|---|
-| All stages (questions 1 to 8, honesty rules, style, example) | `skills/item-report/SKILL.md` |
+| All stages (questions 1 to 8, honesty rules, style, example) | `skills/herald/SKILL.md` |
 | Checks | `scripts/validate.py`, `tests/` |
 
 When the flow changes, the map changes in the same PR.
 
-Updated 2026-11-29 · Herald main 052caac
+Updated 2026-11-29 · Herald feat/rename-skill-herald c83e29d
