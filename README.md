@@ -23,9 +23,9 @@ A sample, abridged to three answers; the full report has eight. See the [complet
 
 > **Bottom line: done and tested; one bug found and fixed, covered by a test.**
 >
-> 2. It lets a user download the current report as a CSV file.
-> 5. Yes. The file matches the page in both test runs.
-> 6. Automated tests export a small report and check the header and every row; they also check an empty report gives only the header. I removed the quoting step on purpose and the comma test failed, so the tests catch that bug. I did not test large reports.
+> 2\. It lets a user download the current report as a CSV file.
+> 5\. Yes. The file matches the page in both test runs.
+> 6\. Automated tests export a small report and check the header and every row; they also check an empty report gives only the header. I removed the quoting step on purpose and the comma test failed, so the tests catch that bug. I did not test large reports.
 >
 > …
 
@@ -62,7 +62,7 @@ flowchart LR
 Herald follows the [Agent Skills](https://agentskills.io) format: a folder with a `SKILL.md`. Copy `skills/item-report/` into the skills folder your host discovers skills from, or give `SKILL.md` to an agent directly.
 
 ```bash
-git clone https://github.com/Gamebreack/Herald.git
+git clone --branch v0.1.0 --depth 1 https://github.com/Gamebreack/Herald.git
 # then copy or symlink Herald/skills/item-report into your host's skills directory
 ```
 
