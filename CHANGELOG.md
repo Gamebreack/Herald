@@ -12,7 +12,7 @@ First release.
 - **The `item-report` skill:** reports a finished work item in eight numbered plain-word questions, with honesty rules (confirmed versus assumed, "not tested" is a valid answer), style rules and an example.
 - **Validator content check `questions`:** the skill lists eight bold questions numbered 1 to 8 in order.
 - **Repository tooling:** standard-library validator (frontmatter, links and the content check) with tests, pre-commit and push hooks (secret scan, `.env` and home-path guards, doc line limits), and a SHA-pinned CI workflow.
-- **Docs:** README with a diagram and a sample, `flow-map.md`, CONTRIBUTING, SECURITY and issue and pull request templates.
+- **Docs:** README with a diagram and a sample, `flow-map.md`, CONTRIBUTING, SECURITY, the MIT LICENSE, and issue and pull request templates.
 
 [Unreleased]: https://github.com/Gamebreack/Herald/compare/v0.1.0...HEAD
 [0.1.0]: https://github.com/Gamebreack/Herald/releases/tag/v0.1.0
