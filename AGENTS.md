@@ -1,0 +1,27 @@
+# Herald — repo rules
+
+This repo holds the `item-report` Agent Skill (a plain-word, eight-question report for a finished work item) and a standard-library validator for it. The skill is currently a stub.
+
+## Hard rules
+
+- No commits, pushes, tags, releases or remote changes without explicit operator authorization. Workers never commit or push. Before committing, run the pre-commit hooks; never use `--no-verify`.
+- Feature branches merge into a single development branch (`dev`); only `dev` is pushed and PRed to `main`.
+- The skill under `skills/item-report/` stays host-agnostic: no host, harness, agent-type, model or provider names, and no runner or adapter.
+- The skill name stays lowercase `item-report` (Agent Skills naming). The project and repository are called Herald.
+- One home per fact: link instead of copying.
+- Reference docs stay under 200 lines (`scripts/check-doc-length.sh`).
+- Secrets, credentials, personal endpoints, personal or employer names and machine-specific paths never enter the repo.
+- When the flow of the skill changes, update `flow-map.md` in the same pull request.
+
+## Required checks
+
+These must pass before merge and before release:
+
+```bash
+python3 scripts/validate.py
+python3 -m unittest discover -s tests
+```
+
+## Planning
+
+If a locally excluded `CONTEXT.md` exists at the root, read it first; local planning files are never committed. Releases: see [CONTRIBUTING.md](CONTRIBUTING.md).
