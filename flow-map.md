@@ -112,4 +112,4 @@ sequenceDiagram
 
 When the flow changes, the map changes in the same PR.
 
-Updated 2026-11-29 · Herald feature/b01-write-skill 8a746c0
+Updated 2026-11-29 · Herald f104ff4
