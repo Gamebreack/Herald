@@ -5,6 +5,7 @@ Checks:
   frontmatter  SKILL.md has a name equal to its folder and a description; values are strict YAML
                (a plain scalar may not contain ": " or start with an indicator character).
   links        every relative Markdown link in tracked files resolves.
+  questions    the skill lists eight bold questions numbered 1 to 8 in order.
 
 Usage: python3 scripts/validate.py [--root PATH]
 Exit status is 0 when every check passes, 1 otherwise.
@@ -133,10 +134,21 @@ def check_links(root: Path) -> list[str]:
                 errors.append(f"{rel}: broken link {target}")
     return errors
 
+QUESTION_RE = re.compile(r"^(\d+)\. \*\*(.+?\?)\*\*", re.M)
+
+
+def check_questions(root: Path) -> list[str]:
+    """The skill lists exactly eight bold questions, numbered 1 to 8 in order."""
+    numbers = [int(n) for n, _ in QUESTION_RE.findall(read(root, SKILL))]
+    if numbers != list(range(1, 9)):
+        return [f"{SKILL}: expected bold questions numbered 1-8 in order, found {numbers}"]
+    return []
+
 
 CHECKS = [
     ("frontmatter", check_frontmatter),
     ("links", check_links),
+    ("questions", check_questions),
 ]
 
 

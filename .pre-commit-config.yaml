@@ -38,7 +38,7 @@ repos:
         stages: [pre-commit]
 
       - id: validate
-        name: validator (item-report frontmatter, links)
+        name: validator (item-report frontmatter, links, questions)
         entry: python3 scripts/validate.py
         language: system
         pass_filenames: false
