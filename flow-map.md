@@ -71,12 +71,12 @@ flowchart TD
     AG["<b>Agent</b><br/>any host that loads skills"]
     RD["<b>Operator</b><br/>the user"]
     EV["<b>Tests and reviews</b><br/>the project's evidence"]
-    PD["<b>Progress and mode skills</b><br/>optional, if installed"]
+    PD["<b>Session conventions</b><br/>progress block or collection point, if used"]
 
     SK -->|"rules"| AG
     EV -->|"evidence"| AG
     AG -->|"report"| RD
-    PD -.->|"block, queue"| AG
+    PD -.->|"follow if present"| AG
 
     classDef ext fill:#e7eae8,stroke:#8a968f,color:#1b221e
     classDef front fill:#ffffff,stroke:#3d4a43,color:#1b221e,stroke-width:1.5px
@@ -112,4 +112,4 @@ sequenceDiagram
 
 When the flow changes, the map changes in the same PR.
 
-Updated 2026-11-29 · Herald f104ff4
+Updated 2026-11-29 · Herald feature/b01-write-skill f104ff4
