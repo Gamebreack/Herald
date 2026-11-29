@@ -4,7 +4,7 @@ The path through the `item-report` skill, from A (work item finished) to B (oper
 
 Renders on GitHub and claude.ai; VS Code needs a Mermaid extension.
 
-> **Status:** reviewed by a fresh agent; not rendered. Every stage below exists in `skills/item-report/SKILL.md`. Nothing is released, and the skill is not wired into `mao-setup`; installing it is a manual copy.
+> **Status:** reviewed by a fresh agent; not rendered. Every stage below exists in `skills/item-report/SKILL.md`. First release: v0.1.0. `mao-setup` offers it as an optional skill once that change lands in MAO; until then, installing it is a manual copy.
 > Lines: solid = exists · red dashed or red band = missing · dotted = optional or read-only · "no code yet" (or "not described") box = missing stage · grey = outside the target · light grey dashed box = side path
 
 ## 1. What happens
@@ -112,4 +112,4 @@ sequenceDiagram
 
 When the flow changes, the map changes in the same PR.
 
-Updated 2026-11-29 · Herald feature/b01-write-skill f104ff4
+Updated 2026-11-29 · Herald main 052caac
