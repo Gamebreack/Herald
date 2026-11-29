@@ -4,9 +4,9 @@
 [![License: MIT](https://img.shields.io/github/license/Gamebreack/Herald)](LICENSE)
 [![Validate](https://github.com/Gamebreack/Herald/actions/workflows/validate.yml/badge.svg)](https://github.com/Gamebreack/Herald/actions/workflows/validate.yml)
 
-Herald holds `item-report`, an optional Agent Skill. Agents tend to say "done" with a wall of text or a list of commands. This skill makes every finished item (a feature, a fix, a milestone step) readable in under a minute, and honest about what was tested and what was only assumed.
+Herald holds `herald`, an optional Agent Skill. Agents tend to say "done" with a wall of text or a list of commands. This skill makes every finished item (a feature, a fix, a milestone step) readable in under a minute, and honest about what was tested and what was only assumed.
 
-> **Status:** v0.1.0 is the first release. See [CHANGELOG.md](CHANGELOG.md).
+> **Status:** v0.2.0 is the current release. See [CHANGELOG.md](CHANGELOG.md).
 
 ## What you get
 
@@ -19,7 +19,7 @@ Herald holds `item-report`, an optional Agent Skill. Agents tend to say "done" w
 
 ## What a report looks like
 
-A sample, abridged to three answers; the full report has eight. See the [complete example](skills/item-report/SKILL.md#5-example) and the [questions](skills/item-report/SKILL.md#2-the-eight-questions) in the skill.
+A sample, abridged to three answers; the full report has eight. See the [complete example](skills/herald/SKILL.md#5-example) and the [questions](skills/herald/SKILL.md#2-the-eight-questions) in the skill.
 
 > **Bottom line: done and tested; one bug found and fixed, covered by a test.**
 >
@@ -59,11 +59,11 @@ flowchart LR
 
 ## Install
 
-Herald follows the [Agent Skills](https://agentskills.io) format: a folder with a `SKILL.md`. Copy `skills/item-report/` into the skills folder your host discovers skills from, or give `SKILL.md` to an agent directly.
+Herald follows the [Agent Skills](https://agentskills.io) format: a folder with a `SKILL.md`. Copy `skills/herald/` into the skills folder your host discovers skills from, or give `SKILL.md` to an agent directly.
 
 ```bash
-git clone --branch v0.1.0 --depth 1 https://github.com/Gamebreack/Herald.git
-# then copy or symlink Herald/skills/item-report into your host's skills directory
+git clone --branch v0.2.0 --depth 1 https://github.com/Gamebreack/Herald.git
+# then copy or symlink Herald/skills/herald into your host's skills directory
 ```
 
 ### With MAO
@@ -72,13 +72,13 @@ Once [PR #17](https://github.com/Gamebreack/multi-agent-orchestration/pull/17) i
 
 ## Works well with
 
-It pairs well with `session-modes` ([Janus](https://github.com/Gamebreack/Janus)) and `progress-display` ([Abacus](https://github.com/Gamebreack/Abacus)), but needs neither.
+It pairs well with `janus` ([Janus](https://github.com/Gamebreack/Janus)) and `abacus` ([Abacus](https://github.com/Gamebreack/Abacus)), but needs neither.
 
 ## Repository layout
 
 | Path | What |
 |---|---|
-| `skills/item-report/SKILL.md` | the skill |
+| `skills/herald/SKILL.md` | the skill |
 | `scripts/validate.py`, `tests/` | standard-library validator and its tests |
 | `flow-map.md` | the flow, three diagrams |
 

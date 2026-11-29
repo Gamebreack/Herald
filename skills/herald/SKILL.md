@@ -1,5 +1,5 @@
 ---
-name: item-report
+name: herald
 description: "Report a finished work item in eight numbered plain-word questions. Use when a work item, feature, fix or milestone step is finished and its result must be reported to the operator."
 ---
 

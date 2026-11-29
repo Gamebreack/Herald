@@ -20,7 +20,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-SKILL_DIR = Path("skills/item-report")
+SKILL_DIR = Path("skills/herald")
 SKILL = SKILL_DIR / "SKILL.md"
 
 LINK_RE = re.compile(r"\[[^\]]*\]\(([^)\s]+)\)")
