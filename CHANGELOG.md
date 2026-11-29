@@ -5,4 +5,6 @@ All notable changes to this project are documented here. The format follows [Kee
 ## [Unreleased]
 
 ### Added
-- Repository scaffold; the skill is a stub.
+- Repository scaffold.
+- The `item-report` skill: eight numbered plain-word questions for reporting a finished work item, with honesty and style rules and an example.
+- Validator content check `questions`: the skill lists eight bold questions numbered 1 to 8 in order, with tests that prove it fails.
