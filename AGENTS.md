@@ -1,6 +1,6 @@
 # Herald — repo rules
 
-This repo holds the `item-report` Agent Skill (a plain-word, eight-question report for a finished work item) and a standard-library validator for it. The skill is written but not released yet.
+This repo holds the `item-report` Agent Skill (a plain-word, eight-question report for a finished work item) and a standard-library validator for it. First release: v0.1.0.
 
 ## Hard rules
 
