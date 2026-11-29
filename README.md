@@ -74,7 +74,6 @@ Once [PR #17](https://github.com/Gamebreack/multi-agent-orchestration/pull/17) i
 
 It pairs well with `session-modes` ([Janus](https://github.com/Gamebreack/Janus)) and `progress-display` ([Abacus](https://github.com/Gamebreack/Abacus)), but needs neither.
 
-
 ## Repository layout
 
 | Path | What |
